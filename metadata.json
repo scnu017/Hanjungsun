@@ -1,0 +1,6 @@
+{
+  "name": "HANJUNGSUN (한정선) — Artisanal Korean Fruit Chapssaltteok",
+  "description": "Official D2C and B2B storefront for HANJUNGSUN (한정선), South Korea's handmade fruit chapssaltteok house from Seongsu-dong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
